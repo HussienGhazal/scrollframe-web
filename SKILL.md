@@ -1,16 +1,16 @@
 ---
-name: motioncraft-web
+name: scrollframe-web
 description: >-
   Build bilingual LTR/RTL (English & Arabic) editorial and cinematic web
   interfaces with safe CSS Scroll-Driven motion, zero-hotlink local media,
   strict performance budgets, and automated browser QA. Activate when the user
-  explicitly requests motioncraft-web or asks to build a new landing page,
+  explicitly requests scrollframe-web or asks to build a new landing page,
   cinematic scroll showcase, interactive portfolio, or bilingual AR/EN hero.
   Do not overwrite an existing custom codebase or push live without explicit
   user approval.
 ---
 
-# MotionCraft Web (`motioncraft-web`)
+# ScrollFrame Web (`scrollframe-web`)
 
 A direction-agnostic (**LTR + RTL native**), CSP-safe web design and motion workflow engineered for real production speed, crisp Arabic typography, and restrained visual craft.
 

@@ -23,13 +23,13 @@ All recipes animate GPU-composited properties only (`transform`, `opacity`, `cli
 @supports (animation-timeline: scroll()) {
   @media (prefers-reduced-motion: no-preference) {
     .scroll-rail {
-      animation: mc-rail-grow linear both;
+      animation: sf-rail-grow linear both;
       animation-timeline: scroll(root);
     }
   }
 }
 
-@keyframes mc-rail-grow {
+@keyframes sf-rail-grow {
   from { transform: scaleX(0); }
   to   { transform: scaleX(1); }
 }
@@ -40,22 +40,22 @@ All recipes animate GPU-composited properties only (`transform`, `opacity`, `cli
 Notice the default state is **fully visible** (`opacity: 1; transform: none;`)—elements never stay blank on Safari/Firefox.
 
 ```css
-.mc-reveal {
+.sf-reveal {
   opacity: 1;
   transform: none;
 }
 
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
-    .mc-reveal {
-      animation: mc-slide-reveal linear both;
+    .sf-reveal {
+      animation: sf-slide-reveal linear both;
       animation-timeline: view();
       animation-range: entry 0% cover 28%;
     }
   }
 }
 
-@keyframes mc-slide-reveal {
+@keyframes sf-slide-reveal {
   from {
     opacity: 0.2;
     transform: translate3d(calc(var(--dir-sign, 1) * -16px), 18px, 0);
@@ -97,21 +97,21 @@ if (mq.matches && 'IntersectionObserver' in window) {
 Use on 1 focal visual frame per section (avoid spamming on every card):
 
 ```css
-.mc-frame {
+.sf-frame {
   clip-path: inset(0% 0% 0% 0% round 1rem);
 }
 
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
-    .mc-frame {
-      animation: mc-unclip linear both;
+    .sf-frame {
+      animation: sf-unclip linear both;
       animation-timeline: view();
       animation-range: entry 0% cover 36%;
     }
   }
 }
 
-@keyframes mc-unclip {
+@keyframes sf-unclip {
   from { clip-path: inset(8% 4% 8% 4% round 1.25rem); transform: scale(1.03); }
   to   { clip-path: inset(0% 0% 0% 0% round 1rem);    transform: scale(1); }
 }

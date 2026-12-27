@@ -1,4 +1,4 @@
-# motioncraft-web
+# scrollframe-web
 
 A lightweight, **bilingual LTR/RTL (English & Arabic)** editorial and cinematic web skill for AI coding agents — engineered for strict CSP security, cross-browser scroll-driven motion, and automated browser QA.
 
@@ -10,9 +10,9 @@ Built by [Hussien Ghazal (Aalij.dev)](https://aalij.dev) · MIT Licensed.
 
 Most web-builder prompts and skills assume LTR-only English layouts, rely on external demo video CDNs that break CSP headers, and trigger `animation-timeline` reveals that leave blank sections on browsers without full support.
 
-`motioncraft-web` solves those gaps with six focused, progressive-disclosure Markdown files:
+`scrollframe-web` solves those gaps with six focused, progressive-disclosure Markdown files:
 
-| Problem in Typical AI Web Builds | How `motioncraft-web` Handles It |
+| Problem in Typical AI Web Builds | How `scrollframe-web` Handles It |
 |---|---|
 | LTR-only layouts with broken Arabic RTL | Logical CSS properties (`inset-inline-*`, `margin-inline-*`), `--dir-sign` motion polarity, `0` positive `letter-spacing` on Arabic, `dir="ltr"` isolation for code/numbers |
 | Blank sections on Safari / Firefox | Every element defaults to `opacity: 1; transform: none;`; all `animation-timeline` rules are wrapped in `@supports` + `prefers-reduced-motion: no-preference` |
@@ -34,25 +34,25 @@ Most web-builder prompts and skills assume LTR-only English layouts, rely on ext
 
 ### Antigravity (Global)
 ```bash
-git clone https://github.com/HussienGhazal/motioncraft-web.git ~/.gemini/config/skills/motioncraft-web
+git clone https://github.com/HussienGhazal/scrollframe-web.git ~/.gemini/config/skills/scrollframe-web
 ```
 
 ### Antigravity (Workspace-Scoped)
 ```bash
-git clone https://github.com/HussienGhazal/motioncraft-web.git .agents/skills/motioncraft-web
+git clone https://github.com/HussienGhazal/scrollframe-web.git .agents/skills/scrollframe-web
 ```
 
 ### Claude Code / Cursor / Codex
 Clone this repository locally (or into your agent's skills directory) and instruct your agent:
 
-> Read `SKILL.md` in `motioncraft-web` and follow its 5-stage workflow to build my bilingual AR/EN landing page.
+> Read `SKILL.md` in `scrollframe-web` and follow its 5-stage workflow to build my bilingual AR/EN landing page.
 
 ---
 
 ## Repository Structure
 
 ```text
-motioncraft-web/
+scrollframe-web/
 ├── SKILL.md                         # Core 5-stage workflow, activation & anti-slop rules
 ├── LICENSE                          # MIT License
 ├── README.md
